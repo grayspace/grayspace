@@ -18,6 +18,7 @@ I'm passionate about building, learning, and collaborating on innovative softwar
   I love experimenting with cutting-edge tech, building cross-platform apps, and pushing the boundaries of developer tooling.
   - [CLINT.AI RAG Demo](https://clint-ai-rag-demo-grayspace.up.railway.app/) - A generative AI system using RAG to provide accurate clinical information from a trusted dataset.
   - [Tennessee Land Scouting App](https://se-tn-gis.vercel.app/) - A phone-friendly map app for scouting rural land along Tennessee's I-24, I-65 and I-40. It checks parcels against your buying rules to help you decide whether to pursue, watch or pass, and it works offline.
+  - [Land Flipping Simulator](https://land-flipper-simulator.vercel.app/welcome) - Learn the land flipping business by running one. Buy land, check it for problems and sell it for a profit, in a new county every game. Built with Expo, React Native and Supabase.
   - [FlashcardGenius](https://flashcardgeni.us) - Learn anything with AI generated flashcards.
   - [SleepOnIt AI](https://sleeponitai.com) - Science-backed AI powered decision assistant.
   - [WikiLinkExplorer](https://wiki-link-explorer.replit.app) - Explore deep links and connections of Wikipedia articles with AI analysis. 
